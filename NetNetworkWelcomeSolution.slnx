@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConsoleApp3/ConsoleApp3.csproj" Id="0d0d7ac5-b690-4a8c-a58a-ad4b25a9e46b" />
+  <Project Path="NetNetworkHttpClientApp/NetNetworkHttpClientApp.csproj" Id="191ebb46-ed89-4f29-a59f-f4c030db325d" />
+  <Project Path="NetNetworkHttpClientWorkApp/NetNetworkHttpClientWorkApp.csproj" Id="35417881-cee8-4a72-a2e3-66287a878515" />
+  <Project Path="NetNetworkHttpListenerApp/NetNetworkHttpListenerApp.csproj" Id="cc84b1c8-7f10-4202-9360-2e6a0fafa65d" />
+  <Project Path="NetNetworkWelcomeApp/NetNetworkWelcomeApp.csproj" />
+</Solution>
