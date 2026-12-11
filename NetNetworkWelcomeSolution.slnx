@@ -5,5 +5,8 @@
   <Project Path="NetNetworkHttpClientWorkApp/NetNetworkHttpClientWorkApp.csproj" Id="35417881-cee8-4a72-a2e3-66287a878515" />
   <Project Path="NetNetworkHttpListenerApp/NetNetworkHttpListenerApp.csproj" Id="cc84b1c8-7f10-4202-9360-2e6a0fafa65d" />
   <Project Path="NetNetworkWeatherApiApp/NetNetworkWeatherApiApp.csproj" Id="f46514e4-1f5e-4177-b402-f3c3891c933b" />
+  <Project Path="NetNetworkWebApiAspServerApp/NetNetworkWebApiAspServerApp.csproj" Id="c861e387-2c6b-4b90-936c-0c2304f62d9c" />
+  <Project Path="NetNetworkWebApiClientApp/NetNetworkWebApiClientApp.csproj" Id="329fdcc3-e625-4ea9-a5b3-e69f08b14544" />
+  <Project Path="NetNetworkWebApiServerApp/NetNetworkWebApiServerApp.csproj" Id="17d811fe-d6d7-4f95-938a-623f6555d9de" />
   <Project Path="NetNetworkWelcomeApp/NetNetworkWelcomeApp.csproj" />
 </Solution>
